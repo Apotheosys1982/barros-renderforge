@@ -1,10 +1,11 @@
 {
-  "order": "BRS-ARCH-001",
-  "package": "5071cb6a2fb33eb33ac2f814ec5aade4e1f96ad35ba779a891ed925a8d4460d9",
+  "order": "BRS-VIS-001 / BRS-ARCH-002",
+  "package": "61c3ca454c289786083b8057827b663a7063111819740b97e461090901d82832",
   "inputs": {
     "arroyo": {
-      "src/backend.js": "81a93e146c6b68eb938de74c3ca7a45e9b7eeb9ed28fa5a007cfe2e2d401de94",
-      "src/day.js": "93115d736db82a3f5c29557d2da022b9cea4faf72562b3268955c98c92d3f897",
+      "src/vision.js": "a5003b84438290fa36d05d6f7f66dbfa41a1f486f7c257489eff2619d1af7d1b",
+      "src/backend.js": "ceaa6e64ed0fb3703d6b0d2ae88d7352363086977228c547f77cf5202a08a44a",
+      "src/day.js": "61097d1f44c5ad57cc9c2fb0919e67573628d1c7ac59640597ddcea4dbf1402d",
       "src/facade.js": "9c6c90e26ed1b829c9913bfbb44f54b6ad2e5c424f93757a609eb4bf2e9e37e0",
       "src/pane.js": "62ec2f19f3ec5dcf122a96048dd3c148d12dc6237b8e54bd25339c6800744cb3",
       "src/probes.js": "cea0cdfb7c45261d2763c31ef1c7934b5710b7438d7a3822f6667ce055a281ae",
@@ -19,11 +20,15 @@
       "src/look.js": "39777352ed340ddc25ff12052ff1f859a83de6e76bbd9ea559a3a537d3cd4ae0",
       "src/recipes.json": "fa0bbd9083eafb6356e8196ea684037a85f8f71c8bbedd1f06c9c9c3bd2e4dff",
       "src/materials.js": "fe51635d5e8764acd2e62d7200d5f7b83179e1b9e7f337da3da532ef7688f438",
-      "src/index.js": "24501d90f1ff146e060c93bb8814728e3d0da454c570f9d01ffd6cd9f506522f"
+      "src/perceptual.js": "478ce820cf85ca8752033992aa10651177cb2937976af6fefbbd5635377ae279",
+      "src/hybrid.js": "ce51de06d88b6c64999501bd220a9fc470afadeea2619fdb5392054d4d7e1cf9",
+      "src/finish.js": "d9a5ae7e0619c9593092148039f3f46a698d0b88445aafa44c267d845ad0f900",
+      "src/index.js": "5a3192bba46403d49f5bc579aa9a0be4ee1595eb5d97dec0eda682d0942df03c"
     },
     "arroyo-compact": {
-      "src/backend.js": "81a93e146c6b68eb938de74c3ca7a45e9b7eeb9ed28fa5a007cfe2e2d401de94",
-      "src/day.js": "93115d736db82a3f5c29557d2da022b9cea4faf72562b3268955c98c92d3f897",
+      "src/vision.js": "a5003b84438290fa36d05d6f7f66dbfa41a1f486f7c257489eff2619d1af7d1b",
+      "src/backend.js": "ceaa6e64ed0fb3703d6b0d2ae88d7352363086977228c547f77cf5202a08a44a",
+      "src/day.js": "61097d1f44c5ad57cc9c2fb0919e67573628d1c7ac59640597ddcea4dbf1402d",
       "src/facade.js": "9c6c90e26ed1b829c9913bfbb44f54b6ad2e5c424f93757a609eb4bf2e9e37e0",
       "src/pane.js": "62ec2f19f3ec5dcf122a96048dd3c148d12dc6237b8e54bd25339c6800744cb3",
       "src/probes.js": "cea0cdfb7c45261d2763c31ef1c7934b5710b7438d7a3822f6667ce055a281ae",
@@ -38,11 +43,15 @@
       "src/look.js": "39777352ed340ddc25ff12052ff1f859a83de6e76bbd9ea559a3a537d3cd4ae0",
       "src/recipes.json": "fa0bbd9083eafb6356e8196ea684037a85f8f71c8bbedd1f06c9c9c3bd2e4dff",
       "src/materials.js": "fe51635d5e8764acd2e62d7200d5f7b83179e1b9e7f337da3da532ef7688f438",
-      "src/index.js": "24501d90f1ff146e060c93bb8814728e3d0da454c570f9d01ffd6cd9f506522f"
+      "src/perceptual.js": "478ce820cf85ca8752033992aa10651177cb2937976af6fefbbd5635377ae279",
+      "src/hybrid.js": "ce51de06d88b6c64999501bd220a9fc470afadeea2619fdb5392054d4d7e1cf9",
+      "src/finish.js": "d9a5ae7e0619c9593092148039f3f46a698d0b88445aafa44c267d845ad0f900",
+      "src/index.js": "5a3192bba46403d49f5bc579aa9a0be4ee1595eb5d97dec0eda682d0942df03c"
     },
     "residence": {
-      "src/backend.js": "81a93e146c6b68eb938de74c3ca7a45e9b7eeb9ed28fa5a007cfe2e2d401de94",
-      "src/day.js": "93115d736db82a3f5c29557d2da022b9cea4faf72562b3268955c98c92d3f897",
+      "src/vision.js": "a5003b84438290fa36d05d6f7f66dbfa41a1f486f7c257489eff2619d1af7d1b",
+      "src/backend.js": "ceaa6e64ed0fb3703d6b0d2ae88d7352363086977228c547f77cf5202a08a44a",
+      "src/day.js": "61097d1f44c5ad57cc9c2fb0919e67573628d1c7ac59640597ddcea4dbf1402d",
       "src/facade.js": "9c6c90e26ed1b829c9913bfbb44f54b6ad2e5c424f93757a609eb4bf2e9e37e0",
       "src/pane.js": "62ec2f19f3ec5dcf122a96048dd3c148d12dc6237b8e54bd25339c6800744cb3",
       "src/probes.js": "cea0cdfb7c45261d2763c31ef1c7934b5710b7438d7a3822f6667ce055a281ae",
@@ -57,142 +66,27 @@
       "src/look.js": "39777352ed340ddc25ff12052ff1f859a83de6e76bbd9ea559a3a537d3cd4ae0",
       "src/recipes.json": "fa0bbd9083eafb6356e8196ea684037a85f8f71c8bbedd1f06c9c9c3bd2e4dff",
       "src/materials.js": "fe51635d5e8764acd2e62d7200d5f7b83179e1b9e7f337da3da532ef7688f438",
-      "src/index.js": "24501d90f1ff146e060c93bb8814728e3d0da454c570f9d01ffd6cd9f506522f",
+      "src/perceptual.js": "478ce820cf85ca8752033992aa10651177cb2937976af6fefbbd5635377ae279",
+      "src/hybrid.js": "ce51de06d88b6c64999501bd220a9fc470afadeea2619fdb5392054d4d7e1cf9",
+      "src/finish.js": "d9a5ae7e0619c9593092148039f3f46a698d0b88445aafa44c267d845ad0f900",
+      "src/index.js": "5a3192bba46403d49f5bc579aa9a0be4ee1595eb5d97dec0eda682d0942df03c",
+      "kit/ashlar.js": "3d770374a38cddf34b4ac49ce3ef1d33093650a4c26d1f056d79296f54f56fc0",
       "src/kit.js": "8d5c937cd7b11e2a442cfbc09ddb0e2a817926effec09ed1bad8f5676cd79fb2",
       "kit/furniture.js": "9f9a1810c8ba02b03a9f96fbe2cbb38025ea9ac7d470f7c95700ec8df123d83c",
-      "kit/planting.js": "547c0fb3d5da4ca40b13fc765315e524d44a008acc3e703593acdefb22b9d99c"
+      "kit/planting.js": "547c0fb3d5da4ca40b13fc765315e524d44a008acc3e703593acdefb22b9d99c",
+      "kit/meadow.js": "f833d3b5d214521f39fa2af7cdb39e8a112c6b3b809cf495606ae3872e23a08a",
+      "kit/clearance.js": "f944cfa19e4418196bd3a267ee76fedf496d323d73999468dbf935ffd21e29ff"
     }
   },
   "parity": {
     "full": {
-      "before": "54756b9e689b28a7fdfc2f622cc29db99bd9bdbd3f9f33f2120799b62654d8b8",
-      "after": "ea187101082f24eb6f730e0f59e60d8dcaceadd5fc3dd9a83f07afb076596be2",
-      "smoke": {
-        "file": "Arroyo-RF.html",
-        "hash": "ea187101082f24eb6f730e0f59e60d8dcaceadd5fc3dd9a83f07afb076596be2",
-        "chrome": "159.0.8154.113",
-        "bad": [],
-        "poses": [
-          [
-            "street",
-            0
-          ],
-          [
-            "living",
-            0
-          ],
-          [
-            "kitchen",
-            0
-          ],
-          [
-            "bedroom",
-            0
-          ],
-          [
-            "bath",
-            0
-          ],
-          [
-            "porch",
-            0
-          ],
-          [
-            "east",
-            0
-          ],
-          [
-            "rear",
-            0
-          ],
-          [
-            "detail",
-            0
-          ],
-          [
-            "garden",
-            0
-          ],
-          [
-            "listing",
-            0
-          ],
-          [
-            "lawn",
-            0
-          ],
-          [
-            "threshold",
-            0
-          ],
-          [
-            "glass",
-            0
-          ],
-          [
-            "stucco",
-            0
-          ]
-        ],
-        "params": {
-          "length": 9,
-          "terrace": 1.93,
-          "windowWidth": 2.2,
-          "frame": "iron",
-          "sofaOffset": 0
-        },
-        "width": 2.2,
-        "barrier": false,
-        "shell": {
-          "isBox3": true,
-          "min": {
-            "x": -4.502999782562256,
-            "y": -0.4320000112056732,
-            "z": -2.8559999465942383
-          },
-          "max": {
-            "x": 4.55049991607666,
-            "y": 2.7799999713897705,
-            "z": 2.799999952316284
-          }
-        },
-        "glazing": [
-          "iron",
-          "bronze",
-          "glass",
-          "EPDM",
-          "travertine",
-          "linen"
-        ],
-        "mirrors": 1,
-        "probes": [
-          {
-            "invalid": 15,
-            "blocked": 4388,
-            "filtered": 40312,
-            "nonfinite": 0,
-            "edges": 4197,
-            "repaired": 12,
-            "unresolved": 3
-          },
-          {
-            "invalid": 15,
-            "blocked": 4570,
-            "filtered": 40130,
-            "nonfinite": 0,
-            "edges": 4261,
-            "repaired": 12,
-            "unresolved": 3
-          }
-        ],
-        "hdr": 960,
-        "assemblies": 15
-      },
+      "html": "3e2cc3dc6cf816257b4cc19bb9080c34bff5f2f9f67bdbee82c033fd6bc6bed2",
+      "errors": [],
       "views": {
         "bedroom": {
           "sha256": "573c68c8afebd46455d613bdb22b1dc7186219d4102edbc89a13b6901678b21c",
-          "ms": 73.30000001192093,
-          "profile": "2.0.0-rc.2",
+          "ms": 74,
+          "profile": "2.1.0-rc.5",
           "geom": {
             "geometries": 171,
             "textures": 63
@@ -217,8 +111,8 @@
         },
         "living": {
           "sha256": "1d908ac0165fb9d866cad54f0315b271b3b6f004f79abd77861e0109963751fa",
-          "ms": 58,
-          "profile": "2.0.0-rc.2",
+          "ms": 57.80000001192093,
+          "profile": "2.1.0-rc.5",
           "geom": {
             "geometries": 171,
             "textures": 63
@@ -243,8 +137,8 @@
         },
         "street": {
           "sha256": "33b3c4e1f101e4d9bbae951d30686e0711765fe16d02581b98295355f71a3ebe",
-          "ms": 81.5,
-          "profile": "2.0.0-rc.2",
+          "ms": 132.8999999910593,
+          "profile": "2.1.0-rc.5",
           "geom": {
             "geometries": 171,
             "textures": 63
@@ -269,8 +163,8 @@
         },
         "glass": {
           "sha256": "48ea65cad4637b74fae5fcb9c213c9696d163858e07fb68a7028ba77359c3a14",
-          "ms": 64,
-          "profile": "2.0.0-rc.2",
+          "ms": 74,
+          "profile": "2.1.0-rc.5",
           "geom": {
             "geometries": 171,
             "textures": 63
@@ -295,8 +189,8 @@
         },
         "garden": {
           "sha256": "69b023749abc06b36c157b89eb5c63a8a956d68e44e3c6f8fd4c93702f0d9b93",
-          "ms": 80.59999999403954,
-          "profile": "2.0.0-rc.2",
+          "ms": 74.80000001192093,
+          "profile": "2.1.0-rc.5",
           "geom": {
             "geometries": 171,
             "textures": 63
@@ -321,8 +215,8 @@
         },
         "kitchen": {
           "sha256": "f0ad7436f47d350f4d22246277d20c3c490742c2284b763b4f287d4bacc8d477",
-          "ms": 76.90000000596046,
-          "profile": "2.0.0-rc.2",
+          "ms": 58.5,
+          "profile": "2.1.0-rc.5",
           "geom": {
             "geometries": 171,
             "textures": 63
@@ -347,8 +241,8 @@
         },
         "bath": {
           "sha256": "552d8eeb9057ee18fc9d81274465dc73bcfadfc8b16a7a02569cc36b599c60e1",
-          "ms": 83.70000000298023,
-          "profile": "2.0.0-rc.2",
+          "ms": 84.5,
+          "profile": "2.1.0-rc.5",
           "geom": {
             "geometries": 171,
             "textures": 65
@@ -375,7 +269,7 @@
       "baseline": {
         "bedroom": {
           "sha256": "573c68c8afebd46455d613bdb22b1dc7186219d4102edbc89a13b6901678b21c",
-          "ms": 87.40000000596046,
+          "ms": 68.29999999701977,
           "geom": {
             "geometries": 171,
             "textures": 63
@@ -397,7 +291,7 @@
         },
         "living": {
           "sha256": "1d908ac0165fb9d866cad54f0315b271b3b6f004f79abd77861e0109963751fa",
-          "ms": 52.70000000298023,
+          "ms": 51.80000001192093,
           "geom": {
             "geometries": 171,
             "textures": 63
@@ -419,7 +313,7 @@
         },
         "street": {
           "sha256": "33b3c4e1f101e4d9bbae951d30686e0711765fe16d02581b98295355f71a3ebe",
-          "ms": 77.6000000089407,
+          "ms": 76.29999999701977,
           "geom": {
             "geometries": 171,
             "textures": 63
@@ -441,7 +335,7 @@
         },
         "glass": {
           "sha256": "48ea65cad4637b74fae5fcb9c213c9696d163858e07fb68a7028ba77359c3a14",
-          "ms": 63.5,
+          "ms": 69.6000000089407,
           "geom": {
             "geometries": 171,
             "textures": 63
@@ -463,7 +357,7 @@
         },
         "garden": {
           "sha256": "69b023749abc06b36c157b89eb5c63a8a956d68e44e3c6f8fd4c93702f0d9b93",
-          "ms": 55.599999994039536,
+          "ms": 76.59999999403954,
           "geom": {
             "geometries": 171,
             "textures": 63
@@ -485,7 +379,7 @@
         },
         "kitchen": {
           "sha256": "f0ad7436f47d350f4d22246277d20c3c490742c2284b763b4f287d4bacc8d477",
-          "ms": 45.400000005960464,
+          "ms": 50.20000000298023,
           "geom": {
             "geometries": 171,
             "textures": 63
@@ -507,7 +401,7 @@
         },
         "bath": {
           "sha256": "552d8eeb9057ee18fc9d81274465dc73bcfadfc8b16a7a02569cc36b599c60e1",
-          "ms": 73.90000000596046,
+          "ms": 85.5,
           "geom": {
             "geometries": 171,
             "textures": 65
@@ -530,134 +424,13 @@
       }
     },
     "-compact": {
-      "before": "4bf40cf79ce623fcff5b538f28a06626c9d601795fd01b37ffd07b2537fece42",
-      "after": "c6b580842966a42420d488bb000ede714ebfd2f34b8cbe743fa731f073cf2ab8",
-      "smoke": {
-        "file": "Arroyo-RF-compact.html",
-        "hash": "c6b580842966a42420d488bb000ede714ebfd2f34b8cbe743fa731f073cf2ab8",
-        "chrome": "159.0.8154.113",
-        "bad": [],
-        "poses": [
-          [
-            "street",
-            0
-          ],
-          [
-            "living",
-            0
-          ],
-          [
-            "kitchen",
-            0
-          ],
-          [
-            "bedroom",
-            0
-          ],
-          [
-            "bath",
-            0
-          ],
-          [
-            "porch",
-            0
-          ],
-          [
-            "east",
-            0
-          ],
-          [
-            "rear",
-            0
-          ],
-          [
-            "detail",
-            0
-          ],
-          [
-            "garden",
-            0
-          ],
-          [
-            "listing",
-            0
-          ],
-          [
-            "lawn",
-            0
-          ],
-          [
-            "threshold",
-            0
-          ],
-          [
-            "glass",
-            0
-          ],
-          [
-            "stucco",
-            0
-          ]
-        ],
-        "params": {
-          "length": 9,
-          "terrace": 1.93,
-          "windowWidth": 2.2,
-          "frame": "iron",
-          "sofaOffset": 0
-        },
-        "width": 2.2,
-        "barrier": false,
-        "shell": {
-          "isBox3": true,
-          "min": {
-            "x": -4.502999782562256,
-            "y": -0.4320000112056732,
-            "z": -2.8559999465942383
-          },
-          "max": {
-            "x": 4.55049991607666,
-            "y": 2.7799999713897705,
-            "z": 2.799999952316284
-          }
-        },
-        "glazing": [
-          "iron",
-          "bronze",
-          "glass",
-          "EPDM",
-          "travertine",
-          "linen"
-        ],
-        "mirrors": 1,
-        "probes": [
-          {
-            "invalid": 15,
-            "blocked": 4388,
-            "filtered": 40312,
-            "nonfinite": 0,
-            "edges": 4197,
-            "repaired": 12,
-            "unresolved": 3
-          },
-          {
-            "invalid": 15,
-            "blocked": 4570,
-            "filtered": 40130,
-            "nonfinite": 0,
-            "edges": 4261,
-            "repaired": 12,
-            "unresolved": 3
-          }
-        ],
-        "hdr": 960,
-        "assemblies": 15
-      },
+      "html": "a2db03f6cfd52d1a00c4b909957e31fed99cb47610d17eea4bd43be55647d785",
+      "errors": [],
       "views": {
         "bedroom": {
           "sha256": "c92e7af90393b51ba3ac214a8722521621bb0f0a87fe6d027ca6cde4c6783987",
-          "ms": 74.09999999403954,
-          "profile": "2.0.0-rc.2",
+          "ms": 85.5,
+          "profile": "2.1.0-rc.5",
           "geom": {
             "geometries": 171,
             "textures": 63
@@ -682,8 +455,8 @@
         },
         "living": {
           "sha256": "0ecb36d9541b45dba2310a877807ec327145215574a001e62afd3f2207538bfb",
-          "ms": 59.79999999701977,
-          "profile": "2.0.0-rc.2",
+          "ms": 51,
+          "profile": "2.1.0-rc.5",
           "geom": {
             "geometries": 171,
             "textures": 63
@@ -708,8 +481,8 @@
         },
         "street": {
           "sha256": "bd447a691ff585884399fe4619271e763b0e37ec48167ddea8bc1009b76ffda6",
-          "ms": 118.59999999403954,
-          "profile": "2.0.0-rc.2",
+          "ms": 111.09999999403954,
+          "profile": "2.1.0-rc.5",
           "geom": {
             "geometries": 171,
             "textures": 63
@@ -734,8 +507,8 @@
         },
         "glass": {
           "sha256": "b1ad3ef604bdbbb5712326ac77cdd19c87d8d78b5ce4510f62b57a7cc1f205c8",
-          "ms": 80.70000000298023,
-          "profile": "2.0.0-rc.2",
+          "ms": 78.70000000298023,
+          "profile": "2.1.0-rc.5",
           "geom": {
             "geometries": 171,
             "textures": 63
@@ -760,8 +533,8 @@
         },
         "garden": {
           "sha256": "0905c0b2292b9baa9cd3d6174597e3cf1335c51065ff847532e2e675a0c7020c",
-          "ms": 73.09999999403954,
-          "profile": "2.0.0-rc.2",
+          "ms": 70.1000000089407,
+          "profile": "2.1.0-rc.5",
           "geom": {
             "geometries": 171,
             "textures": 63
@@ -786,8 +559,8 @@
         },
         "kitchen": {
           "sha256": "fe09979cb4ed5b73b93ebeb88a3f54a54a1c1ba44b5c1e1fcad44592bddb9c89",
-          "ms": 56,
-          "profile": "2.0.0-rc.2",
+          "ms": 62.29999999701977,
+          "profile": "2.1.0-rc.5",
           "geom": {
             "geometries": 171,
             "textures": 63
@@ -812,8 +585,8 @@
         },
         "bath": {
           "sha256": "f566601132071b23461293a09f37d1e6fdfcf043b7b069618246a214d3293b15",
-          "ms": 77.70000000298023,
-          "profile": "2.0.0-rc.2",
+          "ms": 68,
+          "profile": "2.1.0-rc.5",
           "geom": {
             "geometries": 171,
             "textures": 65
@@ -840,7 +613,7 @@
       "baseline": {
         "bedroom": {
           "sha256": "c92e7af90393b51ba3ac214a8722521621bb0f0a87fe6d027ca6cde4c6783987",
-          "ms": 77.5,
+          "ms": 88.90000000596046,
           "geom": {
             "geometries": 171,
             "textures": 63
@@ -862,7 +635,7 @@
         },
         "living": {
           "sha256": "0ecb36d9541b45dba2310a877807ec327145215574a001e62afd3f2207538bfb",
-          "ms": 48.70000000298023,
+          "ms": 51.5,
           "geom": {
             "geometries": 171,
             "textures": 63
@@ -884,7 +657,7 @@
         },
         "street": {
           "sha256": "bd447a691ff585884399fe4619271e763b0e37ec48167ddea8bc1009b76ffda6",
-          "ms": 70.09999999403954,
+          "ms": 69.8999999910593,
           "geom": {
             "geometries": 171,
             "textures": 63
@@ -906,7 +679,7 @@
         },
         "glass": {
           "sha256": "b1ad3ef604bdbbb5712326ac77cdd19c87d8d78b5ce4510f62b57a7cc1f205c8",
-          "ms": 62.5,
+          "ms": 62,
           "geom": {
             "geometries": 171,
             "textures": 63
@@ -928,7 +701,7 @@
         },
         "garden": {
           "sha256": "0905c0b2292b9baa9cd3d6174597e3cf1335c51065ff847532e2e675a0c7020c",
-          "ms": 61.79999999701977,
+          "ms": 56.3999999910593,
           "geom": {
             "geometries": 171,
             "textures": 63
@@ -950,7 +723,7 @@
         },
         "kitchen": {
           "sha256": "fe09979cb4ed5b73b93ebeb88a3f54a54a1c1ba44b5c1e1fcad44592bddb9c89",
-          "ms": 50.79999999701977,
+          "ms": 49.70000000298023,
           "geom": {
             "geometries": 171,
             "textures": 63
@@ -972,7 +745,7 @@
         },
         "bath": {
           "sha256": "f566601132071b23461293a09f37d1e6fdfcf043b7b069618246a214d3293b15",
-          "ms": 74.70000000298023,
+          "ms": 64.09999999403954,
           "geom": {
             "geometries": 171,
             "textures": 65
@@ -996,72 +769,123 @@
     }
   },
   "consumer": {
-    "browser": "159.0.8154.113",
-    "scenes": [
-      {
-        "source": "e1fc3eb7905bc0458b50db742b343e86decd191d59ae42f0ff395abab76c8512",
-        "release": {
-          "geometries": 3,
-          "materials": 3,
-          "textures": 0
-        },
-        "replay": 20,
-        "shader": true,
-        "seed": 5,
-        "program": "657465d53a6a455ef19a10b3ed03395c4df870fa1277a32105afe5c07d53b293"
-      },
-      {
-        "source": "9f68ed7633ceeb566bee76dadd95969cab037700d4a09229bfa17b363115db6f",
-        "release": {
-          "geometries": 3,
-          "materials": 3,
-          "textures": 0
-        },
-        "replay": 364,
-        "shader": true,
-        "seed": 91,
-        "program": "ce0312600d9cfbe2a594f5b02b4b9be9d300136639a49a67776236f040923a66"
-      }
-    ],
-    "runtime": {
-      "version": "2.0.0-rc.2",
-      "stats": [
+    "build": "e5d4b9a89677eb3c2ca9685365e072ae8bb914283f12a812ade85de228475d0f",
+    "chrome": "159.0.8154.113",
+    "sampleFrames": 251,
+    "fpsIncludingSnapshots": 49.8355427090601,
+    "peakTreeKiB": 1537936,
+    "distance": 6.509845000000031,
+    "rootClearance": 0.2306507242131779,
+    "perception": "opt in",
+    "reducedMotionEmulation": true,
+    "hybrid": {
+      "probe": "3f62d54e272f791b8140879ed5748ad1d983bb2bcfcc7e058dbc55a079f94a07",
+      "release": "e5d4b9a89677eb3c2ca9685365e072ae8bb914283f12a812ade85de228475d0f",
+      "runs": [
         {
-          "invalid": 8,
-          "blocked": 17372,
-          "filtered": 86653,
-          "nonfinite": 0,
-          "edges": 8031,
-          "repaired": 3,
-          "unresolved": 5
+          "mode": "mixed",
+          "h": {
+            "frames": 39,
+            "draws": 665,
+            "mesh": 15,
+            "gaussian": 2,
+            "hybrid": 9,
+            "used": 77869,
+            "sectorBytes": 566320
+          },
+          "fps": 50.00833472245373,
+          "digest": "7e274d8785490552cb6d6e8fb7a0e032e603e8ad36131e63ab09cf11d379f8ef"
         },
         {
-          "invalid": 8,
-          "blocked": 17372,
-          "filtered": 86653,
-          "nonfinite": 0,
-          "edges": 8031,
-          "repaired": 3,
-          "unresolved": 5
+          "mode": "mesh",
+          "h": {
+            "frames": 39,
+            "draws": 0,
+            "mesh": 26,
+            "gaussian": 0,
+            "hybrid": 0,
+            "used": 0,
+            "sectorBytes": 0
+          },
+          "fps": 51.43151037202124,
+          "digest": "982fdbcb7875c951b554847c3f8e6b63e8b680f3c48cc7e662bb6d5d0fbc9b2f"
+        },
+        {
+          "mode": "mesh",
+          "h": {
+            "frames": 39,
+            "draws": 0,
+            "mesh": 26,
+            "gaussian": 0,
+            "hybrid": 0,
+            "used": 0,
+            "sectorBytes": 0
+          },
+          "fps": 50,
+          "digest": "982fdbcb7875c951b554847c3f8e6b63e8b680f3c48cc7e662bb6d5d0fbc9b2f"
+        },
+        {
+          "mode": "mixed",
+          "h": {
+            "frames": 39,
+            "draws": 665,
+            "mesh": 15,
+            "gaussian": 2,
+            "hybrid": 9,
+            "used": 77869,
+            "sectorBytes": 566320
+          },
+          "fps": 56.25351584474028,
+          "digest": "7e274d8785490552cb6d6e8fb7a0e032e603e8ad36131e63ab09cf11d379f8ef"
         }
       ],
-      "counts": [
-        48,
-        10,
-        38
-      ],
-      "assemblies": [
-        "interior",
-        "home",
-        "header",
-        "floor",
-        "roof",
-        "ground",
-        "site",
-        "grove"
-      ]
+      "changedPixels": 33332
     },
-    "consumer": "b5a8d1e7c3ea7defe74ba7f349bcf1909101f500aa2197042669a1e5f3d351e1"
+    "affectedPixels": {
+      "solar": {
+        "pixels": 200947,
+        "mae": 13.525732421875,
+        "sha": "d1f2df473638b97a7b50ea4b57452ac1d0bbe8e6eb16f71700104d65cffe0e0d"
+      },
+      "indirect": {
+        "pixels": 888465,
+        "mae": 27.013333333333332,
+        "sha": "57530102ebbde0fc85c08339639ee23e63061ca6281728f118abbc06f2267593"
+      },
+      "planar": {
+        "pixels": 144653,
+        "mae": 2.1513353587962962,
+        "sha": "7e5ebfd1f10b0bcff34339d1322117c17f1c1c53caf7e54a97bb37ee818726b7"
+      },
+      "splats": {
+        "pixels": 22389,
+        "mae": 0.41464445891203705,
+        "sha": "1e4b15de58f0023783931f98dd0c5fcba017bfd68a5b26bccf9445bf343931e0"
+      },
+      "horizon": {
+        "pixels": 11707,
+        "mae": 0.9184002459490741,
+        "sha": "3d7362dc4cd79d4496c198a6c30eb4bb0de38d51189c1669c4981482a0e96f42"
+      }
+    },
+    "sharedDisplayNegativeControl": {
+      "residence": {
+        "artifact": "e5d4b9a89677eb3c2ca9685365e072ae8bb914283f12a812ade85de228475d0f",
+        "n": 1,
+        "pixels": 906796,
+        "redDrop": 61.98552083333333,
+        "baseline": "682ba47a01e88ab7ff98cc435e582bbc328edbeecebe34f03da354a8817a1d35",
+        "intervention": "5c8a06d7281476d00a54bf18df6fb65d00cf7a96d51b0495872e292d14cb0628"
+      },
+      "arroyo": {
+        "artifact": "3e2cc3dc6cf816257b4cc19bb9080c34bff5f2f9f67bdbee82c033fd6bc6bed2",
+        "n": 1,
+        "pixels": 921534,
+        "redDrop": 80.34903211805556,
+        "baseline": "33b3c4e1f101e4d9bbae951d30686e0711765fe16d02581b98295355f71a3ebe",
+        "intervention": "31d4efb58ee96c997b72d7bcbe7616fd260ca7357b19cf6d0df9f2870bed9d2b"
+      }
+    }
   },
   "native": {
     "closed": {
@@ -1112,38 +936,30 @@
       "ms": 91301,
       "target": "2fa6c8add35b493a5381b7ef81f5b63d9b0569a264595592d8da299c8937c447"
     },
-    "residence": {
-      "xyz": [
-        48,
-        10,
-        38
-      ],
-      "spp": 128,
-      "bounces": 4,
-      "threads": 3,
-      "flags": [
-        "-std=c++17",
-        "-O3",
-        "-ffp-contract=off",
-        "-DRF_X=48",
-        "-DRF_Y=10",
-        "-DRF_Z=38"
-      ],
-      "geometry": "f9dd677ea78f358891a2139d39a5501bca371e322be01b8e87047dd6ddec62a4",
-      "solver": "91e6fdb22271efb6f765a1c14fc268e3c86bf484748794c55399c9771d1d5dfb",
+    "residenceDay": {
       "source": "ba8668714623d1c68d28d6685ccfed734413b70e3fba057d59e07c82c5b38036",
-      "field": "0de3b70df09b4b152e3633526ab97c9455b03593539ca7bab280bb2cceef6d7a",
-      "ms": 214430
+      "field": "1735062f21a4ce3f5dbcd55dee972859e216251b9c92ef7d46f8247000e2f43d",
+      "geometry": "2f2bbcb36ea07440fcd7a676c5e304016a3c0cedf62aa245d821c6b49e213971",
+      "spp": 128,
+      "bounces": 4
+    },
+    "residenceTwilight": {
+      "source": "ba8668714623d1c68d28d6685ccfed734413b70e3fba057d59e07c82c5b38036",
+      "field": "b52e60fa7716ae9d0e04ea57a6e42c4c997a6a2cb9f0131af364e070399d0ac8",
+      "geometry": "2e1adc0e9af78a27cd18ac3b4f4a2d23400fd0bd59cdd6b23807339aaf365455",
+      "spp": 128,
+      "bounces": 4
     }
   },
   "limitations": [
-    "Field parity uses the original exported geometry. It does not prove procedural regeneration of every scene.",
-    "Residence glazing uses reflection probes. A facade or mirror pass needs separate coplanar assemblies.",
-    "No equivalence claim for different scenes, texture sets, hardware, thermal limits or human approval.",
-    "Replay and World examples are synthetic. Light shafts compiled in WebGL2. Salt Hall was not migrated."
+    "Historical open and closed transport equality carried forward with unchanged solver. New structural bakes exclude surface finishes and planting. Night scales evening indirect.",
+    "The hero facade has planar reflections. Other glass uses probes. Five previously reported unresolved probe entries per field remain under review.",
+    "Arroyo exercises the preserved path. Residence exercises the new modules. No full visual acceptance, physical phone, sustained load or universal portability claim.",
+    "A prior foreground wall intersection and an intermediate stale capture failed review. Both are excluded from acceptance."
   ],
   "resolution": [
     1280,
     720
-  ]
+  ],
+  "version": "2.1.0-rc.5"
 }

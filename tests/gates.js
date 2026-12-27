@@ -24,3 +24,20 @@ assert.equal(hidden(o,new T.Vector3(0,1,0),[],3),false)
 console.log('PASS two topology roundtrips, invalid grids, corrupt fields and occlusion controls')
 
 import './lineage.mjs'
+
+import {allocate,observer} from '../src/index.js'
+import {separation,envelope} from '../kit/clearance.js'
+import {meadow} from '../kit/meadow.js'
+const mixed=[{id:'a',diameter:401,cost:4},{id:'b',diameter:90,cost:3},{id:'c',physical:true,diameter:400,cost:3}]
+assert.deepEqual([...allocate(mixed,{cells:7}).plans.values()],['hybrid','mesh','gaussian'])
+assert.equal(allocate(mixed,{cells:0}).used,0)
+assert.throws(()=>allocate([...mixed,mixed[0]],{cells:8}))
+const eye=observer(),low=eye(1,-4,.125),high=eye(.4,2,2)
+assert.ok(low.gain>1&&high.gain<1&&high.focus>low.focus&&high.pupil<low.pupil)
+assert.throws(()=>eye(-1,2,2))
+const grass=meadow({centres:[[0,0,0,1]],seed:2,base:0x556622,tip:0xddee88})
+const shape=envelope([grass.geometry]),root={x:0,y:0,z:0,h:1,size:1},wall=[{x:0,z:0,w:6,d:.2}]
+assert.throws(()=>separation(shape,root,wall,0),/barrier/)
+assert.throws(()=>separation(shape,{...root,y:.01,z:4},wall,0),/unrooted/)
+assert.ok(separation(shape,{...root,z:-2},wall,0)>.1)
+console.log('PASS hybrid budgets, observer adaptation, root and canopy clearance')

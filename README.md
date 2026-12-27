@@ -13,3 +13,7 @@ This release candidate extracts the Arroyo pipeline. It includes an optional fur
 ### Reproduce
 
 Use Node 22. Run `npm ci --ignore-scripts --no-audit` then `npm test` from the release checkout. Check the package digest against SHA256SUMS before local installation. See [implementation origins](LINEAGE.json) and [terms](NOTICE.md).
+
+### 2.1.0-rc.5 · Interactive evaluation
+
+The optional PerceptualForge module selects mesh, hybrid or projected Gaussian foliage. The observer accepts measured scene luminance and focus depth, with LightForge optics supplied by the host. The clearance tests include a regression for wall-hidden trunks. The prior Arroyo profile remains the regression baseline. The optical path and the vegetation changes are under visual review. See the contract for parameter limits.

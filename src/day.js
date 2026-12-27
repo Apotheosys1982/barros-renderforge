@@ -1,10 +1,10 @@
 import * as T from 'three'
 export function skyDome(plan){
  const disk=new T.Mesh(new T.SphereGeometry(140,48,24),new T.ShaderMaterial({
-  uniforms:{sunDir:{value:new T.Vector3(...plan.sun.slice(0,3)).normalize()},zenith:{value:new T.Vector3(...plan.lighting.sky)},horizon:{value:new T.Vector3(...plan.lighting.horizon)}},
+  uniforms:{cloudEnergy:{value:1},sunDir:{value:new T.Vector3(...plan.sun.slice(0,3)).normalize()},zenith:{value:new T.Vector3(...plan.lighting.sky)},horizon:{value:new T.Vector3(...plan.lighting.horizon)}},
   side:T.BackSide,depthWrite:false,
   vertexShader:'varying vec3 ray;void main(){ray=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
-  fragmentShader:`varying vec3 ray;uniform vec3 sunDir,zenith,horizon;
+  fragmentShader:`varying vec3 ray;uniform float cloudEnergy;uniform vec3 sunDir,zenith,horizon;
   float hash21(vec2 x){vec3 q=fract(x.xyx*.1031);q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}
   float noise21(vec2 x){
    vec2 p=floor(x),f=fract(x);f=f*f*(3.-2.*f);
@@ -18,8 +18,8 @@ export function skyDome(plan){
    vec2 uv=d.xz/(h+.073)*vec2(2.04,3.1)+vec2(51.25,7.82);
    float n=.43*noise21(uv)+.27*noise21(uv*2.14)+.13*noise21(uv*4.49)+.09*noise21(uv*9.21)+.05*noise21(uv*19.)+.03*noise21(uv*38.);
    float w=smoothstep(.58,.85,n)*smoothstep(.025,.17,h);
-   L=mix(L,vec3(2.,2.12,2.25),w*.19);
-   L+=vec3(1.5,1.32,1.03)*(pow(cosine,18.)+.75*pow(cosine,120.));
+   L=mix(L,vec3(2.,2.12,2.25)*cloudEnergy,w*.19);
+   L+=vec3(1.5,1.32,1.03)*cloudEnergy*(pow(cosine,18.)+.75*pow(cosine,120.));
    gl_FragColor=vec4(L,1.);
   }`
  }))

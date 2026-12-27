@@ -4,7 +4,7 @@
     "src/backend.js": {
       "source": "hdr.js",
       "original": "4d2961f5ca18d53b8740e19cb30f3a879b728bde49d7ee987e337c4e18d7420f",
-      "implementation": "81a93e146c6b68eb938de74c3ca7a45e9b7eeb9ed28fa5a007cfe2e2d401de94",
+      "implementation": "ceaa6e64ed0fb3703d6b0d2ae88d7352363086977228c547f77cf5202a08a44a",
       "relationship": "adapted"
     },
     "src/contract.js": {
@@ -16,7 +16,7 @@
     "src/day.js": {
       "source": "core/day.js",
       "original": "9aa1b8e85f4c401d1575b620ef092d52e3d5b807e5703b857a3a265bac790230",
-      "implementation": "93115d736db82a3f5c29557d2da022b9cea4faf72562b3268955c98c92d3f897",
+      "implementation": "61097d1f44c5ad57cc9c2fb0919e67573628d1c7ac59640597ddcea4dbf1402d",
       "relationship": "adapted"
     },
     "src/decode.js": {
@@ -46,7 +46,7 @@
     "src/index.js": {
       "source": null,
       "original": null,
-      "implementation": "24501d90f1ff146e060c93bb8814728e3d0da454c570f9d01ffd6cd9f506522f",
+      "implementation": "5a3192bba46403d49f5bc579aa9a0be4ee1595eb5d97dec0eda682d0942df03c",
       "relationship": "new interface"
     },
     "src/kit.js": {
@@ -144,6 +144,48 @@
       "original": "31a8b4d2a89b690f27b3c1fa63b2241ab166359adb1fc5a0a9e27d082243a6fc",
       "implementation": "ba8668714623d1c68d28d6685ccfed734413b70e3fba057d59e07c82c5b38036",
       "relationship": "adapted"
+    },
+    "src/hybrid.js": {
+      "source": "gaussian/runtime.js",
+      "original": "c7eca3ccd4991c6d6df41c7e47167bc1fb2bb88dc281d0aabe14d1221a0571d5",
+      "relationship": "adapted",
+      "implementation": "ce51de06d88b6c64999501bd220a9fc470afadeea2619fdb5392054d4d7e1cf9"
+    },
+    "src/perceptual.js": {
+      "source": null,
+      "original": null,
+      "relationship": "new interface",
+      "implementation": "478ce820cf85ca8752033992aa10651177cb2937976af6fefbbd5635377ae279"
+    },
+    "src/finish.js": {
+      "source": null,
+      "original": null,
+      "relationship": "new interface",
+      "implementation": "d9a5ae7e0619c9593092148039f3f46a698d0b88445aafa44c267d845ad0f900"
+    },
+    "src/vision.js": {
+      "source": null,
+      "original": null,
+      "relationship": "new interface",
+      "implementation": "a5003b84438290fa36d05d6f7f66dbfa41a1f486f7c257489eff2619d1af7d1b"
+    },
+    "kit/clearance.js": {
+      "source": null,
+      "original": null,
+      "relationship": "new interface",
+      "implementation": "f944cfa19e4418196bd3a267ee76fedf496d323d73999468dbf935ffd21e29ff"
+    },
+    "kit/meadow.js": {
+      "source": null,
+      "original": null,
+      "relationship": "new interface",
+      "implementation": "f833d3b5d214521f39fa2af7cdb39e8a112c6b3b809cf495606ae3872e23a08a"
+    },
+    "kit/ashlar.js": {
+      "source": null,
+      "original": null,
+      "relationship": "new interface",
+      "implementation": "3d770374a38cddf34b4ac49ce3ef1d33093650a4c26d1f056d79296f54f56fc0"
     }
   }
 }

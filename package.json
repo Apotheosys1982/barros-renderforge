@@ -1,5 +1,5 @@
 {
- "name":"@barros/renderforge","type":"module","version":"2.0.0-rc.2","private":true,
+ "name":"@barros/renderforge","type":"module","version":"2.1.0-rc.5","private":true,
  "description":"Scene-independent architectural rendering for BARROS Spatial",
  "exports":{".":"./src/index.js","./*":"./*"},
  "files":["src","native","kit","LICENSE","NOTICE.md","LINEAGE.json","CONTRACT.md"],

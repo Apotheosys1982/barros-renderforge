@@ -1,5 +1,6 @@
+import {createVision} from './vision.js'
 import * as T from 'three'
-export function backend(scene,camera,canvas){
+export function backend(scene,camera,canvas,optics){
  const gl=new T.WebGLRenderer({canvas,antialias:false,preserveDrawingBuffer:true})
  if(!canvas)document.body.prepend(gl.domElement)
  gl.toneMapping=T.ACESFilmicToneMapping
@@ -21,6 +22,7 @@ export function backend(scene,camera,canvas){
  #include <colorspace_fragment>
  }`}))
  pass.add(quad)
+ let vision
  let profile='native'
  function size(){
  const scale=profile==='balanced'?Math.min(devicePixelRatio,Math.max(1280/innerWidth,720/innerHeight)):devicePixelRatio
@@ -28,8 +30,13 @@ export function backend(scene,camera,canvas){
  gl.setSize(w,h,false);target.setSize(w,h);camera.aspect=w/h;camera.updateProjectionMatrix()
  }
  size();onresize=size
- return {gl,size,use(cam,w,h){camera=cam;gl.setSize(w,h,false);target.setSize(w,h)},setProfile(name){profile=name;size()},target,supported,render(){
- gl.toneMappingExposure=1.04
+ return {gl,size,use(cam,w,h){camera=cam;gl.setSize(w,h,false);target.setSize(w,h)},setProfile(name){profile=name;size()},target,supported,resetVision(){vision?.dispose();vision=null},render({exposure=1.04,observe=false,dt=0}={}){
+ if(!(exposure>0&&exposure<=8))throw RangeError("Exposure")
+ if(observe){
+  vision??=createVision(gl,quad.material,ortho,optics,target.samples)
+  return vision.render(scene,camera,target.width,target.height,dt,exposure)
+ }
+ gl.toneMappingExposure=exposure
  gl.setRenderTarget(target);gl.render(scene,camera)
  gl.setRenderTarget(null);gl.render(pass,ortho)
  }}
