@@ -1,6 +1,11 @@
 import {photographicResponse,highlightSpread} from './photographic.js'
 import {createVision} from './vision.js'
 import * as T from 'three'
+// Keep native exact. Balanced uses the same pixel budget in both orientations.
+export function renderScale(profile,w,h,dpr){
+ if(![w,h,dpr].every(n=>Number.isFinite(n)&&n>0))throw RangeError('Display dimensions')
+ return profile==='balanced'?Math.min(dpr,Math.sqrt(1280*720/(w*h))):dpr
+}
 export function backend(scene,camera,canvas,optics,{photographic=typeof __RF_STUDY__!=='undefined' && __RF_STUDY__}={}){
  const gl=new T.WebGLRenderer({canvas,antialias:false,preserveDrawingBuffer:true})
  if(!canvas)document.body.prepend(gl.domElement)
@@ -27,7 +32,7 @@ export function backend(scene,camera,canvas,optics,{photographic=typeof __RF_STU
  let vision
  let profile='native'
  function size(){
- const scale=profile==='balanced'?Math.min(devicePixelRatio,Math.max(1280/innerWidth,720/innerHeight)):devicePixelRatio
+ const scale=renderScale(profile,Math.max(1,innerWidth),Math.max(1,innerHeight),devicePixelRatio)
  const w=Math.round(innerWidth*scale),h=Math.round(innerHeight*scale)
  gl.setSize(w,h,false);target.setSize(w,h);camera.aspect=w/h;camera.updateProjectionMatrix()
  }

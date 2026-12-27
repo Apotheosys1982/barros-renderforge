@@ -30,3 +30,7 @@ The review branch adds kit/fit.js for a decoded, straight, static assembly. Supp
 Use kit/volume.js to generate the existing box projection for one to three spatially bounded reflection probes. Bounds are finite min and max triples with the capture inside. Cubemaps and a shared planar reflection remain approximations. They do not simulate general optical transport. The planting kit preserves surface anchors across four deterministic growth habits. The furniture atelier exposes a reusable grouped breakfast setting. Placement belongs to the caller.
 
 Run npm test and compare active downstream views. Do not claim visual acceptance from lineage or unit checks. See VIS-002.json for source review scope. A package label alone does not identify this unreleased branch.
+
+## VIS-002 review · frame pacing
+
+Native preserves device pixel ratio. Balanced is opt-in and limits the internal framebuffer to approximately 1280 × 720 pixels in total area in either orientation. Keep the aspect ratio, optical pass, materials and MSAA. Sample exposure synchronously at first observation. Afterwards, allow one GPU read to complete asynchronously while the last reading drives adaptation. Reset and disposal invalidate late completions. A read rejection selects synchronous metering. Temporal exposure may lag by a measurement. Measure frame spacing and stalls, not average FPS alone.

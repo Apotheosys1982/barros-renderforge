@@ -98,3 +98,27 @@ import {planting} from '../kit/planting.js'
  }
 }
 console.log('PASS static bay fitting, reflection volumes and varied rooted silhouettes')
+{
+ const {renderScale}=await import('../src/backend.js')
+ const {exposureReader}=await import('../src/vision.js')
+ assert.equal(renderScale('native',390,844,3),3)
+ assert.equal(renderScale('balanced',844,390,3),renderScale('balanced',390,844,3))
+ assert.equal(renderScale('balanced',640,360,1),1)
+ assert.equal(renderScale('balanced',1920,1080,2),2/3)
+ assert.throws(()=>renderScale('balanced',0,844,3))
+ const values=[],queue=[]
+ const gl={readRenderTargetPixels(...args){args.at(-1)[0]=13},
+  readRenderTargetPixelsAsync(...args){return new Promise((resolve,reject)=>queue.push({resolve,reject,data:args.at(-1)}))}}
+ const reader=exposureReader(gl,{},v=>values.push(v[0]))
+ const flush=()=>new Promise(r=>setImmediate(r))
+ reader.read();reader.read();reader.read()
+ assert.equal(queue.length,1);assert.equal(reader.ready(),false)
+ queue[0].data[0]=44;queue[0].resolve();await flush()
+ assert.deepEqual(values,[13,44])
+ reader.read();reader.reset();reader.read()
+ queue[1].data[0]=200;queue[1].resolve();await flush()
+ assert.deepEqual(values,[13,44,13])
+ reader.read();queue[2].reject(new Error('unsupported'));await flush()
+ reader.read();assert.deepEqual(values,[13,44,13,13])
+ console.log('PASS native and portrait scale, delayed exposure, stale and failed readback')
+}

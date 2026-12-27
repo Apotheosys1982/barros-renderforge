@@ -5,7 +5,7 @@
   "changes": {
     "src/backend.js": {
       "previous": "ceaa6e64ed0fb3703d6b0d2ae88d7352363086977228c547f77cf5202a08a44a",
-      "candidate": "eab7a26cc89d8dfb5faa98b500d2d35ecf24e8d66f68c220915156048b86b962"
+      "candidate": "6a2173638ce87af140b36ca5e15e130ba9fcd4bc9c81dee45cb758121194e14d"
     },
     "src/photographic.js": {
       "previous": null,
@@ -13,7 +13,7 @@
     },
     "src/vision.js": {
       "previous": "a5003b84438290fa36d05d6f7f66dbfa41a1f486f7c257489eff2619d1af7d1b",
-      "candidate": "d0d97be56b47548ca74c809e5e05bd3c86f6614373ef9f6a1d2ccdb48912a412"
+      "candidate": "7756ae5e01b288dd01ce4c42317e5533bf94db88352fa349a094e0454dc625e6"
     },
     "src/day.js": {
       "previous": "61097d1f44c5ad57cc9c2fb0919e67573628d1c7ac59640597ddcea4dbf1402d",
@@ -48,7 +48,7 @@
       "candidate": "b41257b7d95947fcc99db2c2413dd0e100ff3ca0aa9652a9a4fc3367f433fa86"
     }
   },
-  "lineage": "8abaccf182b9dafa1f16c39b25effe21d899953771d390cb3b3c5238a5bc9336",
+  "lineage": "54becbd6a6ae4c677b2af9eb608077fa36ee95dc9761898e6c2ee3842f761bd4",
   "promotion": false,
   "rounds": {
     "control": "58bca9ebafd549850fc57fb8e50937ff4b2da97c9fe777190380fd3b05ea0351",
