@@ -18,7 +18,7 @@ export function residency({scene,spec,gl,cam,s,grove}){
  const r=spec.resources
  if(!r)return {enabled:false,render:fn=>fn()}
  const F=new T.Frustum(),PV=new T.Matrix4(),p=cam.position,last=p.clone(),vel=new T.Vector3(),forward=new T.Vector3(),goal=new T.Vector3(),delta=new T.Vector3()
- const items=[],shower=new T.Box3(),mirror=new T.Box3(),groups=[],canopy=scene.getObjectByName(r.canopy)
+ const items=[],shower=new T.Box3(),mirror=new T.Box3(),groups=[],canopy=r.canopy?scene.getObjectByName(r.canopy):null
  for(const [key,{zone}] of Object.entries(spec.assemblies)){
   const root=scene.getObjectByName(key),list=[]
   root.traverse(o=>{

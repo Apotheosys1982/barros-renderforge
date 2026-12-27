@@ -9,8 +9,17 @@ for(const d of ['src','kit','native'])for(const f of fs.readdirSync(d)){
  assert.equal(hash(k),paths[k].implementation,k)
 }
 const b=read('BLACKBOX.json')
+// The release receipt describes rc.5 permanently. The new execution is separate.
+const trial=read('VIS-002.json')
+assert.equal(hash('BLACKBOX.json'),trial.baselineReceipt)
+assert.equal(hash('LINEAGE.json'),trial.lineage)
+assert.equal(trial.promotion,false)
+for(const [key,h] of Object.entries(trial.changes)){
+ assert.equal(hash(key),h.candidate)
+ if(h.previous)assert.ok(Object.values(b.inputs).some(x=>x[key]===h.previous))
+}
 for(const [id,files] of Object.entries(b.inputs)){
- for(const [k,h] of Object.entries(files))assert.equal(hash(k),h,id+' '+k)
+ for(const [k,h] of Object.entries(files))assert.equal(trial.changes[k]?.previous??hash(k),h,id+' '+k)
  for(const module of ['backend','lighting','look','materials','probes','day','optics'])assert.ok(files['src/'+module+'.js'])
 }
 for(const id of ['arroyo','residence'])assert(b.inputs[id])

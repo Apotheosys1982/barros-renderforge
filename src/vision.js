@@ -1,3 +1,4 @@
+import {highlightSpread} from "./photographic.js"
 import * as T from 'three'
 const clamp=T.MathUtils.clamp
 export function observer(){
@@ -33,7 +34,7 @@ export function createVision(gl,display,ortho,source,samples){
  float d=mix(clipInv.x,clipInv.y,texture2D(depthMap,vec2(.5)).x);
  gl_FragColor=vec4((ev/25.+12.)/20.,sqrt(max(0.,d)*.25),.5+tint/50.,1.);
  }`)
- const lens=pass(fragmentShader.replace('void main()',source+'\nvoid main()').replace('texture2D(hdr,st).rgb','perceive(st)'))
+ const lens=pass(fragmentShader.replace(highlightSpread,'').replace('void main()',source+'\nvoid main()').replace('texture2D(hdr,st).rgb','perceive(st)'))
  const pixel=new Uint8Array(4)
  let age=1,adapt=observer(),ev=0,d=0,chroma=0
  return {

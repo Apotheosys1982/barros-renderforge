@@ -4,7 +4,7 @@
     "src/backend.js": {
       "source": "hdr.js",
       "original": "4d2961f5ca18d53b8740e19cb30f3a879b728bde49d7ee987e337c4e18d7420f",
-      "implementation": "ceaa6e64ed0fb3703d6b0d2ae88d7352363086977228c547f77cf5202a08a44a",
+      "implementation": "eab7a26cc89d8dfb5faa98b500d2d35ecf24e8d66f68c220915156048b86b962",
       "relationship": "adapted"
     },
     "src/contract.js": {
@@ -16,7 +16,7 @@
     "src/day.js": {
       "source": "core/day.js",
       "original": "9aa1b8e85f4c401d1575b620ef092d52e3d5b807e5703b857a3a265bac790230",
-      "implementation": "61097d1f44c5ad57cc9c2fb0919e67573628d1c7ac59640597ddcea4dbf1402d",
+      "implementation": "85f4551ae4a9fc31854012929515dbe438fd38800a54d2ed21cce3da91d83d74",
       "relationship": "adapted"
     },
     "src/decode.js": {
@@ -106,7 +106,7 @@
     "src/residency.js": {
       "source": "core/residency.js",
       "original": "dcfa53d9e103f1a39529df7bc21884500884e3defe99dcf00e80a8e4b4d78bc7",
-      "implementation": "fc4f408c642ce0ee9aeae59099d15e6e2851bf2c124de7eda6c36718d4b97edc",
+      "implementation": "e5072ea178a75557baff8c997737f2f3d6d274d53d0b9e271e067d7903a0d18a",
       "relationship": "adapted"
     },
     "src/streams.js": {
@@ -167,7 +167,7 @@
       "source": null,
       "original": null,
       "relationship": "new interface",
-      "implementation": "a5003b84438290fa36d05d6f7f66dbfa41a1f486f7c257489eff2619d1af7d1b"
+      "implementation": "d0d97be56b47548ca74c809e5e05bd3c86f6614373ef9f6a1d2ccdb48912a412"
     },
     "kit/clearance.js": {
       "source": null,
@@ -186,6 +186,24 @@
       "original": null,
       "relationship": "new interface",
       "implementation": "3d770374a38cddf34b4ac49ce3ef1d33093650a4c26d1f056d79296f54f56fc0"
+    },
+    "src/photographic.js": {
+      "source": null,
+      "original": null,
+      "relationship": "new optional review pass",
+      "implementation": "bd9911952872b60fe4ac4d2a740b927b7da1ccdcd67e8ea0618fb159d4031a66"
+    },
+    "kit/mineral.js": {
+      "source": null,
+      "original": null,
+      "relationship": "new optional review pass",
+      "implementation": "783fd50907817a8246c708aee3b4fb387f554b7165f0e089fea2315e8c54cb02"
+    },
+    "kit/scatter.js": {
+      "source": null,
+      "original": null,
+      "relationship": "new optional review pass",
+      "implementation": "84ad58a4a6831ffbdc629b1f29a28687fd1c69c7da9c8a107aa38ecaa832187b"
     }
   }
 }

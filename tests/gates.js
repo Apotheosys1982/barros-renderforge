@@ -41,3 +41,29 @@ assert.throws(()=>separation(shape,root,wall,0),/barrier/)
 assert.throws(()=>separation(shape,{...root,y:.01,z:4},wall,0),/unrooted/)
 assert.ok(separation(shape,{...root,z:-2},wall,0)>.1)
 console.log('PASS hybrid budgets, observer adaptation, root and canopy clearance')
+
+import {transplant} from '../kit/scatter.js'
+import {residency} from '../src/residency.js'
+import {mineralFinish} from '../kit/mineral.js'
+{
+ const parent=new T.Group(),mesh=new T.InstancedMesh(new T.BoxGeometry(.12,.2,.1),new T.MeshStandardMaterial(),1)
+ const region={x:7,z:-10,y:.425,w:3,d:1.8,size:1,density:6}
+ assert.equal(transplant(parent,mesh,[region],132),32)
+ for(let i=0;i<parent.children[0].count;i++){
+  const transform=new T.Matrix4()
+  parent.children[0].getMatrixAt(i,transform)
+  const bounds=mesh.geometry.boundingBox.clone().applyMatrix4(transform)
+  assert(Math.abs(bounds.min.y-(region.y-.003))<1e-6)
+  assert(bounds.min.x>=5.5&&bounds.max.x<=8.5&&bounds.min.z>=-10.9&&bounds.max.z<=-9.1)
+ }
+ assert.throws(()=>transplant(parent,mesh,[{...region,density:Infinity}]))
+ assert.throws(()=>transplant(parent,mesh,[{...region,density:1e6}]))
+ assert.throws(()=>mineralFinish(mesh.material))
+ const scene=new T.Scene(),cam=new T.PerspectiveCamera(55,1,.1,40)
+ scene.add(parent)
+ const spec={assemblies:{},resources:{canopy:'',locate:()=>1,priority:{1:1},exteriorCell:1,occluders:[],budgetMS:33}}
+ const api=residency({scene,spec,cam,gl:{info:{memory:{geometries:1}},shadowMap:{}},s:{}})
+ let draws=0;api.render(()=>draws++)
+ assert.equal(draws,1)
+}
+console.log('PASS attached detail, bounds, budget, material and missing canopy controls')

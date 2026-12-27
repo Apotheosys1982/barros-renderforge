@@ -1,4 +1,4 @@
-import {photographicResponse} from './photographic.js'
+import {photographicResponse,highlightSpread} from './photographic.js'
 import {createVision} from './vision.js'
 import * as T from 'three'
 export function backend(scene,camera,canvas,optics,{photographic=typeof __RF_STUDY__!=='undefined' && __RF_STUDY__}={}){
@@ -16,7 +16,7 @@ export function backend(scene,camera,canvas,optics,{photographic=typeof __RF_STU
  vertexShader:'varying vec2 st;void main(){st=uv;gl_Position=vec4(position.xy,0.,1.);}',
  fragmentShader:`uniform sampler2D hdr;varying vec2 st;
  void main(){gl_FragColor=vec4(texture2D(hdr,st).rgb*vec3(.96,1.,1.035),1.);
- ${photographic?photographicResponse:''}
+ ${photographic?highlightSpread+photographicResponse:''}
  // Retain hue near the upper shoulder before the single display transform.
  float peak=max(gl_FragColor.r,max(gl_FragColor.g,gl_FragColor.b));
  if(peak>1.5)gl_FragColor.rgb*=(1.5+2.35*(1.-exp((1.5-peak)/2.35)))/peak;
