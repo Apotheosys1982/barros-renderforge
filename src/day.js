@@ -3,7 +3,7 @@ export function skyDome(plan){
  const disk=new T.Mesh(new T.SphereGeometry(140,48,24),new T.ShaderMaterial({
   uniforms:{cloudEnergy:{value:1},sunDir:{value:new T.Vector3(...plan.sun.slice(0,3)).normalize()},zenith:{value:new T.Vector3(...plan.lighting.sky)},horizon:{value:new T.Vector3(...plan.lighting.horizon)}},
   side:T.BackSide,depthWrite:false,
-  vertexShader:'varying vec3 ray;void main(){ray=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+  vertexShader:'varying vec3 ray;void main(){ray=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);gl_Position.z=min(gl_Position.z,gl_Position.w);}',
   fragmentShader:`varying vec3 ray;uniform float cloudEnergy;uniform vec3 sunDir,zenith,horizon;
   float hash21(vec2 x){vec3 q=fract(x.xyx*.1031);q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}
   float noise21(vec2 x){
