@@ -1,0 +1,8 @@
+{
+ "name":"@barros/renderforge","type":"module","version":"2.0.0-rc.2","private":true,
+ "description":"Scene-independent architectural rendering for BARROS Spatial",
+ "exports":{".":"./src/index.js","./*":"./*"},
+ "files":["src","native","kit","LICENSE","NOTICE.md","LINEAGE.json","CONTRACT.md"],
+ "scripts":{"test":"node tests/gates.js"},
+ "dependencies":{"three":"0.187.0","meshoptimizer":"1.3.0"}
+}

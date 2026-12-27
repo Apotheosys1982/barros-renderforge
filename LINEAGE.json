@@ -1,0 +1,149 @@
+{
+  "baseline": "RF-PHOTO-012 / RenderForge/Photo",
+  "files": {
+    "src/backend.js": {
+      "source": "hdr.js",
+      "original": "4d2961f5ca18d53b8740e19cb30f3a879b728bde49d7ee987e337c4e18d7420f",
+      "implementation": "81a93e146c6b68eb938de74c3ca7a45e9b7eeb9ed28fa5a007cfe2e2d401de94",
+      "relationship": "adapted"
+    },
+    "src/contract.js": {
+      "source": null,
+      "original": null,
+      "implementation": "5c51d66a98ba52e3a44d01687211692cfa913233b3dd22fff5f452ae6865a86d",
+      "relationship": "new interface"
+    },
+    "src/day.js": {
+      "source": "core/day.js",
+      "original": "9aa1b8e85f4c401d1575b620ef092d52e3d5b807e5703b857a3a265bac790230",
+      "implementation": "93115d736db82a3f5c29557d2da022b9cea4faf72562b3268955c98c92d3f897",
+      "relationship": "adapted"
+    },
+    "src/decode.js": {
+      "source": "core/decode.js",
+      "original": "21e437c1f6fe7819c3ec123a414be92206959f5ae5f6ea06984203d741fc8585",
+      "implementation": "21e437c1f6fe7819c3ec123a414be92206959f5ae5f6ea06984203d741fc8585",
+      "relationship": "unchanged"
+    },
+    "src/emit.js": {
+      "source": "core/native.js",
+      "original": "01a490c60c25302208be32bb0d6f26f604d95d8b445a2efb70bf8be3bc711261",
+      "implementation": "e27e6b5b31b985181d7315567b9e234f91739bee831c0734bc0854573a9553fe",
+      "relationship": "adapted"
+    },
+    "src/encode.js": {
+      "source": "core/encode.js",
+      "original": "e7f12bfbc91e9462a04efb0420aea29d3d7538a11d005e0d07f834d6fd08c5be",
+      "implementation": "74bf93f3422c0a37d8fb3dda0385c038713a88e475d5f66ce4f13172e1312740",
+      "relationship": "adapted"
+    },
+    "src/facade.js": {
+      "source": "core/facade.js",
+      "original": "86b5074e625aa8342285a0e3f19405163e6fdac8a38ca8a0c46c078a4abed1a6",
+      "implementation": "9c6c90e26ed1b829c9913bfbb44f54b6ad2e5c424f93757a609eb4bf2e9e37e0",
+      "relationship": "adapted"
+    },
+    "src/index.js": {
+      "source": null,
+      "original": null,
+      "implementation": "24501d90f1ff146e060c93bb8814728e3d0da454c570f9d01ffd6cd9f506522f",
+      "relationship": "new interface"
+    },
+    "src/kit.js": {
+      "source": "core/kit.js",
+      "original": "e520c8b201dc23e66fca28524fc4b1843b88ee091b232a4d4e34805295ab2d7a",
+      "implementation": "8d5c937cd7b11e2a442cfbc09ddb0e2a817926effec09ed1bad8f5676cd79fb2",
+      "relationship": "adapted"
+    },
+    "src/layout.js": {
+      "source": "core/layout.js",
+      "original": "19ddfb5bb8334458664d1b4d94f8bd49cf2df0dbdaba9129ce7e31ee58998d7d",
+      "implementation": "19ddfb5bb8334458664d1b4d94f8bd49cf2df0dbdaba9129ce7e31ee58998d7d",
+      "relationship": "unchanged"
+    },
+    "src/lighting.js": {
+      "source": "src/lighting.js",
+      "original": "163c246569e7c88136cd88f677577bed3d90c3bfdc77fbfdc0446586a77e110d",
+      "implementation": "b0002f4f124594317bd34510192e14e6cf47985f69c6b9aa8974abec73d92451",
+      "relationship": "adapted"
+    },
+    "src/look.js": {
+      "source": "materials/look.js",
+      "original": "74c0f81bfa1c3a954f8aaa87250187c6881a2faaec34e4b5ef38633da6fafc59",
+      "implementation": "39777352ed340ddc25ff12052ff1f859a83de6e76bbd9ea559a3a537d3cd4ae0",
+      "relationship": "adapted"
+    },
+    "src/materials.js": {
+      "source": "src/materials.js",
+      "original": "ac8c0ea1ce37ae866e53f84d3b3aef9babb16b395382009f442659aa220071a9",
+      "implementation": "fe51635d5e8764acd2e62d7200d5f7b83179e1b9e7f337da3da532ef7688f438",
+      "relationship": "adapted"
+    },
+    "src/optics.js": {
+      "source": "core/optics.js",
+      "original": "e3c0e114bafc966a1bccd58f36e1913516d300c8ff1b457046d8412d4154f63d",
+      "implementation": "e3c0e114bafc966a1bccd58f36e1913516d300c8ff1b457046d8412d4154f63d",
+      "relationship": "unchanged"
+    },
+    "src/pane.js": {
+      "source": "core/pane.js",
+      "original": "62ec2f19f3ec5dcf122a96048dd3c148d12dc6237b8e54bd25339c6800744cb3",
+      "implementation": "62ec2f19f3ec5dcf122a96048dd3c148d12dc6237b8e54bd25339c6800744cb3",
+      "relationship": "unchanged"
+    },
+    "src/probes.js": {
+      "source": "core/probes.js",
+      "original": "71584962677816bf3b9f29074ec9e4e8a9254d329f6ad52b647a1b3e5f5566a2",
+      "implementation": "cea0cdfb7c45261d2763c31ef1c7934b5710b7438d7a3822f6667ce055a281ae",
+      "relationship": "adapted"
+    },
+    "src/recipes.json": {
+      "source": "maps/recipes.json",
+      "original": "fa0bbd9083eafb6356e8196ea684037a85f8f71c8bbedd1f06c9c9c3bd2e4dff",
+      "implementation": "fa0bbd9083eafb6356e8196ea684037a85f8f71c8bbedd1f06c9c9c3bd2e4dff",
+      "relationship": "unchanged"
+    },
+    "src/residency.js": {
+      "source": "core/residency.js",
+      "original": "dcfa53d9e103f1a39529df7bc21884500884e3defe99dcf00e80a8e4b4d78bc7",
+      "implementation": "fc4f408c642ce0ee9aeae59099d15e6e2851bf2c124de7eda6c36718d4b97edc",
+      "relationship": "adapted"
+    },
+    "src/streams.js": {
+      "source": "core/streams.js",
+      "original": "f72470a6bdf9ef3385932227762e268c2ba90c2ebe238fe788f2bc7eef7374e5",
+      "implementation": "f72470a6bdf9ef3385932227762e268c2ba90c2ebe238fe788f2bc7eef7374e5",
+      "relationship": "unchanged"
+    },
+    "src/tiers.json": {
+      "source": "materials/tiers.json",
+      "original": "3e0306ec12ac90c7d34cfa531442839cfff044e5906b17455ae8134b505185b6",
+      "implementation": "3e0306ec12ac90c7d34cfa531442839cfff044e5906b17455ae8134b505185b6",
+      "relationship": "unchanged"
+    },
+    "kit/furniture.js": {
+      "source": "src/rooms.js",
+      "original": "6a7e7b081fc71e0c5d5758b2e584bcbb455e494a83235a06df71d4afbbe590cf",
+      "implementation": "9f9a1810c8ba02b03a9f96fbe2cbb38025ea9ac7d470f7c95700ec8df123d83c",
+      "relationship": "adapted"
+    },
+    "kit/planting.js": {
+      "source": "src/garden.js",
+      "original": "6ee371f849df3c5ad800331581143d6522a628021c5fcbad0320416ef849d7cc",
+      "implementation": "547c0fb3d5da4ca40b13fc765315e524d44a008acc3e703593acdefb22b9d99c",
+      "relationship": "adapted"
+    },
+    "native/run.mjs": {
+      "source": null,
+      "original": null,
+      "implementation": "6e32a5a0fd382e7bbd91b97ee588a877f40a3914edeffbf7ce71ee3b4c7b3d5e",
+      "relationship": "new interface"
+    },
+    "native/transport.cpp": {
+      "source": "bake.cpp",
+      "original": "31a8b4d2a89b690f27b3c1fa63b2241ab166359adb1fc5a0a9e27d082243a6fc",
+      "implementation": "ba8668714623d1c68d28d6685ccfed734413b70e3fba057d59e07c82c5b38036",
+      "relationship": "adapted"
+    }
+  }
+}
