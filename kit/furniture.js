@@ -293,5 +293,23 @@ export function atelier(mat){
   }
 
  }
- return {place,bed,sofa,chair,landscape,table,reeded,solid,spin,bowl,vase,book,bead,cord,cyl,rod,axisPillow,patch,oak,nut,stone,cream,gold,iron,ash,linen,ivory,jute,terra,moss,ceramic,page,herb,steel,glaze}
+ // Worktop and shelf dressing share the same metre-scale joinery and ceramics.
+ function breakfast(){
+   const mug=(x,z)=>{
+     spin(cream,x,.014,z,[[0,0],[.033,0],[.043,.081],[.042,.092],[.039,.092],[.039,.085],[.032,.009],[0,.009]])
+     cord(cream,[[x+.04,.086,z],[x+.071,.089,z],[x+.065,.056,z],[x+.035,.034,z]],.005)
+     cyl(nut,x,.089,z,.038,.002)
+   }
+   solid(oak,0,.007,0,.49,.014,.28,.004)
+   mug(.102,.02);mug(-.122,-.032)
+   bowl(-.531,0,.01,.19)
+   for(let j=0;j<6;j++){
+     const a=j*2*PI/6
+     bead(j%3?terra:moss,-.531+.091*cos(a),.098,.01+.091*sin(a),.046,1.04,.96)
+   }
+   bead(terra,-.531,.131,.015,.054)
+   vase(.54,0,.03,.85,ceramic)
+   book(.836,0,-.014,-.17)
+ }
+ return {place,breakfast,bed,sofa,chair,landscape,table,reeded,solid,spin,bowl,vase,book,bead,cord,cyl,rod,axisPillow,patch,oak,nut,stone,cream,gold,iron,ash,linen,ivory,jute,terra,moss,ceramic,page,herb,steel,glaze}
 }

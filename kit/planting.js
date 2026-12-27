@@ -107,9 +107,20 @@ export function planting(beds,mat,trees,plants,grade){
  }
  mesh(beds,tree.done(),bark,'Olea • forks')
  // Blue agaves. Blades follow a central channel and twist upward to a marginal thorn.
- const rosette=build(),agaves=[]
- for(let k=0;k<28;k++){
-   const a=2.39996*k+.22*sin(7*k),f=k/28,h=(.33+f*.8)*(1+.12*cos(k*16)),r=.82*(1-f)+.05,blue=new C(0x428078).lerp(new C(0xadbfaa),rand())
+ // Keep roots fixed and share the silhouette within each growth habit.
+ const forms=[[28,.82,1,0x428078,0xadbfaa],[35,.62,1.23,0x566932,0xbdce73],
+  [22,.91,.74,0x495b34,0xbcb667],[43,.74,.95,0x355e52,0x94a68b]]
+ const batches=forms.map(()=>[])
+ for(const [x,y,z,s] of plants){
+   if(![x,y,z,s].every(Number.isFinite)||s<=0)throw Error('Invalid root')
+   const type=Math.floor(rand()*forms.length)
+   batches[type].push([new V(x,y-.012,z),rand()*TAU,new V(s*(.72+.26*rand()),s*(.75+.3*rand()),s*(.72+.26*rand()))])
+ }
+ for(const [index,[n,radius,height,base,tip]] of forms.entries()){
+ if(!batches[index].length)continue
+ const rosette=build()
+ for(let k=0;k<n;k++){
+   const a=2.39996*k+.22*sin(7*k),f=k/n,h=height*(.33+f*.8)*(1+.16*cos(k*16)),r=radius*(1-f)+.05,blue=new C(base).lerp(new C(tip),rand())
    for(let i=0;i<=7;i++){
      const t=i/7,w=(.025+.115*sin(pow(t,.72)*PI))*(1-f*.47)*(1-.95*t**9),phi=a+.13*t
      let p=radial(phi,r*(1.55*t-.55*t*t),h*t-.087*sin(PI*t)+.109*t**7)
@@ -121,6 +132,6 @@ export function planting(beds,mat,trees,plants,grade){
    }
  }
 
- for(const [x,y,z,s] of plants)agaves.push([new V(x,y,z),rand()*TAU,s])
- instances(beds,rosette.done(),growth,'Agave • folded blades',agaves)
+ instances(beds,rosette.done(),growth,'Agave • folded blades '+index,batches[index])
+ }
 }

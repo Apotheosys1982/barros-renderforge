@@ -67,3 +67,34 @@ import {mineralFinish} from '../kit/mineral.js'
  assert.equal(draws,1)
 }
 console.log('PASS attached detail, bounds, budget, material and missing canopy controls')
+
+import {fitRun} from '../kit/fit.js'
+import {glazingRooms} from '../kit/volume.js'
+import {planting} from '../kit/planting.js'
+{
+ const src=new T.Group()
+ for(let i=0;i<4;i++){
+   const slab=new T.Mesh(new T.BoxGeometry(.99,1,.5),new T.MeshStandardMaterial())
+   slab.geometry.translate(.5+i,.5,.25)
+   src.add(slab)
+ }
+ const a=fitRun(src,{width:3,base:[2,0,-5],bays:[[.99,2]]})
+ const b=fitRun(src,{width:4.1,base:[1,1,1],yaw:Math.PI/2})
+ assert.equal(a.children.length,3);assert.equal(b.children.length,4)
+ assert(Math.abs(new T.Box3().setFromObject(b).getSize(new T.Vector3()).z-4.1)<1e-5)
+ assert.equal(src.children.length,4)
+ assert.throws(()=>fitRun(src,{width:.5,base:[0,0,0]}))
+ assert.throws(()=>fitRun(src,{width:3,base:[0,0,0],bays:[[.6,2],[1.5,2.2]]}))
+ assert.throws(()=>glazingRooms([[0,0,0,1,1,1]],[[1,6,5]]))
+ assert.match(glazingRooms([[1,1,1,3,3,3]],[[2,2,2]]),/boxDir/)
+ const plot=new T.Group()
+ planting(plot,()=>new T.MeshStandardMaterial(),[],Array.from({length:25},(_,i)=>[i,.55,-3,.33]),0)
+ const species=plot.children.filter(m=>m.name.startsWith('Agave'))
+ assert.equal(species.length,4)
+ assert.equal(species.reduce((n,m)=>n+m.count,0),25)
+ for(const mesh of species)for(let i=0;i<mesh.count;i++){
+   const frame=new T.Matrix4();mesh.getMatrixAt(i,frame)
+   assert(Math.abs(frame.elements[13]-.538)<1e-6)
+ }
+}
+console.log('PASS static bay fitting, reflection volumes and varied rooted silhouettes')

@@ -124,13 +124,13 @@
     "kit/furniture.js": {
       "source": "src/rooms.js",
       "original": "6a7e7b081fc71e0c5d5758b2e584bcbb455e494a83235a06df71d4afbbe590cf",
-      "implementation": "9f9a1810c8ba02b03a9f96fbe2cbb38025ea9ac7d470f7c95700ec8df123d83c",
+      "implementation": "b41257b7d95947fcc99db2c2413dd0e100ff3ca0aa9652a9a4fc3367f433fa86",
       "relationship": "adapted"
     },
     "kit/planting.js": {
       "source": "src/garden.js",
       "original": "6ee371f849df3c5ad800331581143d6522a628021c5fcbad0320416ef849d7cc",
-      "implementation": "547c0fb3d5da4ca40b13fc765315e524d44a008acc3e703593acdefb22b9d99c",
+      "implementation": "8da6b3962b360d311499d564fbb436f6926e0164ffac8641b36a5515b9051f44",
       "relationship": "adapted"
     },
     "native/run.mjs": {
@@ -204,6 +204,18 @@
       "original": null,
       "relationship": "new optional review pass",
       "implementation": "84ad58a4a6831ffbdc629b1f29a28687fd1c69c7da9c8a107aa38ecaa832187b"
+    },
+    "kit/fit.js": {
+      "source": null,
+      "original": null,
+      "relationship": "new optional review pass",
+      "implementation": "3d53ceea7add64ce3976818fff82be89d30b9a02dd6cde0d1bb9e70e6a3a4677"
+    },
+    "kit/volume.js": {
+      "source": null,
+      "original": null,
+      "relationship": "new optional review pass",
+      "implementation": "41fde8b6c94153c1f6533008af77a37b062f6b000b94dbb036945703a6d29d75"
     }
   }
 }

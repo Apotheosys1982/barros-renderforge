@@ -22,3 +22,11 @@ kit/ashlar.js accepts length, height, thickness, course span and joint in metres
 ### BRS-VIS-002 evaluation
 
 The optional photographic backend applies low-light response and bounded highlight spread. The existing observer pass remains responsible for lens effects during motion. An absent canopy binding disables its eviction logic. The residency manager keeps its visibility checks. The scatter kit places prepared instance prototypes using metres, explicit support heights, footprint bounds, density and a stable seed. It rejects invalid regions and excessive counts. It does not certify pairwise clearance. The mineral finish requires existing mapped material and normal channels. Preserve the versioned receipt in BLACKBOX.json for the previous release. VIS-002.json records the separate candidate. Its provenance check cannot certify appearance.
+
+## Assembly and optical review extension
+
+The review branch adds kit/fit.js for a decoded, straight, static assembly. Supply a width in metres, a world base vector and yaw in radians. Exclude only reviewed, sorted bay intervals along the local run, measured from its minimum X. This operation cannot infer modular boundaries. A cut through curved or structural elements needs separate geometric review. Retained width scales outside 0.8 to 1.2 are rejected. The library stays read only.
+
+Use kit/volume.js to generate the existing box projection for one to three spatially bounded reflection probes. Bounds are finite min and max triples with the capture inside. Cubemaps and a shared planar reflection remain approximations. They do not simulate general optical transport. The planting kit preserves surface anchors across four deterministic growth habits. The furniture atelier exposes a reusable grouped breakfast setting. Placement belongs to the caller.
+
+Run npm test and compare active downstream views. Do not claim visual acceptance from lineage or unit checks. See VIS-002.json for source review scope. A package label alone does not identify this unreleased branch.

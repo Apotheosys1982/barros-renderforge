@@ -30,9 +30,25 @@
     "kit/scatter.js": {
       "previous": null,
       "candidate": "84ad58a4a6831ffbdc629b1f29a28687fd1c69c7da9c8a107aa38ecaa832187b"
+    },
+    "kit/fit.js": {
+      "previous": null,
+      "candidate": "3d53ceea7add64ce3976818fff82be89d30b9a02dd6cde0d1bb9e70e6a3a4677"
+    },
+    "kit/volume.js": {
+      "previous": null,
+      "candidate": "41fde8b6c94153c1f6533008af77a37b062f6b000b94dbb036945703a6d29d75"
+    },
+    "kit/planting.js": {
+      "previous": "547c0fb3d5da4ca40b13fc765315e524d44a008acc3e703593acdefb22b9d99c",
+      "candidate": "8da6b3962b360d311499d564fbb436f6926e0164ffac8641b36a5515b9051f44"
+    },
+    "kit/furniture.js": {
+      "previous": "9f9a1810c8ba02b03a9f96fbe2cbb38025ea9ac7d470f7c95700ec8df123d83c",
+      "candidate": "b41257b7d95947fcc99db2c2413dd0e100ff3ca0aa9652a9a4fc3367f433fa86"
     }
   },
-  "lineage": "11be72d2b7503b0a2d567408857d8cad8d703e8a46c4aa6ec3707e2da5dc1345",
+  "lineage": "8abaccf182b9dafa1f16c39b25effe21d899953771d390cb3b3c5238a5bc9336",
   "promotion": false,
   "rounds": {
     "control": "58bca9ebafd549850fc57fb8e50937ff4b2da97c9fe777190380fd3b05ea0351",
